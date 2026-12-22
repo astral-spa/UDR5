@@ -14,6 +14,8 @@ Grafica e funzioni sono le stesse del sito della Rete UdR 2.
   - `L1_LCF` *Feriale lunedì–sabato*: linee C1, C2 e C3;
   - `L2_SCLPREF` *Scolastico sabato*;
   - `L3_SCLFEST` *Scolastico festivo*: la domenica.
+  Se per una linea nello stesso giorno valgono più `service_id`, le loro corse sono unite in un solo quadro
+  (etichette in `ETICHETTE_GRUPPI`).
 - **Mappa** (sfondi Esri: stradale, topografica, grigio chiaro, satellite): percorsi della linea con frecce del
   senso di marcia, capolinea P/A, varianti di percorso evidenziabili, filtro per zone, schermo intero, stampa.
 - **Quadro orario** per calendario e direzione, con fermate principali o tutte; clic su una corsa per vederla
